@@ -1,6 +1,6 @@
 [![](https://textcenter.vdap.com/img/logo.png)](https://textcenter.vdap.com/img/logo.png)
 
-Welcome to the Blazor WASM client pages with HTML Server Prerendering Projects
+### Welcome to the Blazor WASM client pages with HTML Server Prerendering Projects
 The Blazor WASM client is the cool technology to create web UI client oriented applications. However, the web UI is not SEO friendly.
 Fortunately, Microsoft.AspNetCore.Mvc.Rendering in NET 5.0 now can render a WASM page. It is used to prerender a WASM in HTML source for search engine's crawlers. 
 We created this projects base on information from [Prerender and integrate ASP.NET Core Razor components](https://docs.microsoft.com/en-us/aspnet/core/blazor/components/prerendering-and-integration?view=aspnetcore-5.0&pivots=webassembly)
